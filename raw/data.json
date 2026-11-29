@@ -1,5 +1,5 @@
 {
- "actualizado": "28/11/2026, 22:42 CET",
+ "actualizado": "29/11/2026, 14:12 CET",
  "clasificacion": [
   {
    "pos": 1,
@@ -133,6 +133,19 @@
   },
   {
    "pos": 11,
+   "equipo": "C.D. 26 DE FEBRERO",
+   "code": "847616",
+   "pts": "11",
+   "j": 10,
+   "g": 3,
+   "e": 2,
+   "p": 5,
+   "gf": "24",
+   "gc": "37",
+   "romeral": false
+  },
+  {
+   "pos": 12,
    "equipo": "C.D. FUTBOL ROMERAL",
    "code": "2064582",
    "pts": "10",
@@ -143,19 +156,6 @@
    "gf": "19",
    "gc": "25",
    "romeral": true
-  },
-  {
-   "pos": 12,
-   "equipo": "C.D. 26 DE FEBRERO",
-   "code": "847616",
-   "pts": "10",
-   "j": 9,
-   "g": 3,
-   "e": 1,
-   "p": 5,
-   "gf": "23",
-   "gc": "36",
-   "romeral": false
   },
   {
    "pos": 13,
@@ -200,13 +200,13 @@
    "pos": 16,
    "equipo": "C.D. ATHLETIC PUERTA BLANCA \"A\"",
    "code": "807215",
-   "pts": "4",
-   "j": 9,
+   "pts": "5",
+   "j": 10,
    "g": 1,
-   "e": 1,
+   "e": 2,
    "p": 7,
-   "gf": "11",
-   "gc": "27",
+   "gf": "12",
+   "gc": "28",
    "romeral": false
   }
  ],
@@ -1301,11 +1301,11 @@
     "visitante_code": "847616",
     "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001548939_Escudo_Athletic_sin_fondo.jpg",
     "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001185325_26_FEBERO.jpg",
-    "gl": "",
-    "gv": "",
+    "gl": "1",
+    "gv": "1",
     "fecha": "29-11-2026",
     "hora": "11:45",
-    "acta": "",
+    "acta": "2653798",
     "romeral": false
    },
    {
@@ -1318,7 +1318,7 @@
     "gl": "",
     "gv": "",
     "fecha": "29-11-2026",
-    "hora": "13:50",
+    "hora": "14:00",
     "acta": "",
     "romeral": false
    },
@@ -27376,6 +27376,295 @@
        "dorsal": "47",
        "name": "Fernandez Wheeler, K.",
        "full": "Fernandez Wheeler, Kevin",
+       "noshow": false
+      }
+     ]
+    }
+   }
+  },
+  "2653798": {
+   "goals": [
+    {
+     "side": "l",
+     "min": "47",
+     "name": "Caceres Sosa, A.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "56",
+     "name": "Ordoñez Fernandez, O.",
+     "kind": ""
+    }
+   ],
+   "cards": [
+    {
+     "team": "C.D. ATHLETIC PUERTA BLANCA A",
+     "min": "51",
+     "name": "Gutierrez Jerez, H.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "C.D. 26 DE FEBRERO",
+     "min": "85",
+     "name": "Otabor Rojas, P.",
+     "kind": "amarilla"
+    }
+   ],
+   "lineups": {
+    "l": {
+     "tit": [
+      {
+       "id": "4865816",
+       "dorsal": "1",
+       "name": "Arroyo Delgado, R.",
+       "full": "Arroyo Delgado, Raul",
+       "noshow": false
+      },
+      {
+       "id": "49040353",
+       "dorsal": "6",
+       "name": "Carrasco Carballo, R.",
+       "full": "Carrasco Carballo, Raul",
+       "noshow": false
+      },
+      {
+       "id": "11921715",
+       "dorsal": "7",
+       "name": "Corrales Ruiz, F.",
+       "full": "Corrales Ruiz, Francisco",
+       "noshow": false
+      },
+      {
+       "id": "11711249",
+       "dorsal": "8",
+       "name": "Gutierrez Jerez, H.",
+       "full": "Gutierrez Jerez, Hector",
+       "noshow": false
+      },
+      {
+       "id": "53350",
+       "dorsal": "10",
+       "name": "Florido Bonilla, I.",
+       "full": "Florido Bonilla, Ivan",
+       "noshow": false
+      },
+      {
+       "id": "2204436",
+       "dorsal": "14",
+       "name": "Díaz Rosa, J.",
+       "full": "Díaz Rosa, José Francisco",
+       "noshow": false
+      },
+      {
+       "id": "15341363",
+       "dorsal": "15",
+       "name": "Osifo Osifo, M.",
+       "full": "Osifo Osifo, Michael Divinity",
+       "noshow": false
+      },
+      {
+       "id": "15319609",
+       "dorsal": "16",
+       "name": "Sánchez Bravo, S.",
+       "full": "Sánchez Bravo, Salvador",
+       "noshow": true
+      },
+      {
+       "id": "35898463",
+       "dorsal": "17",
+       "name": "Zhang, D.",
+       "full": "Zhang, Danni",
+       "noshow": false
+      },
+      {
+       "id": "2282446",
+       "dorsal": "21",
+       "name": "Gonzalez Camero, L.",
+       "full": "Gonzalez Camero, Leo",
+       "noshow": false
+      },
+      {
+       "id": "49181370",
+       "dorsal": "22",
+       "name": "Gonzalez Faura, R.",
+       "full": "Gonzalez Faura, Ruben",
+       "noshow": false
+      }
+     ],
+     "sup": [
+      {
+       "id": "8498395",
+       "dorsal": "13",
+       "name": "Moreno Caturla, M.",
+       "full": "Moreno Caturla, Miguel",
+       "noshow": false
+      },
+      {
+       "id": "16115634",
+       "dorsal": "5",
+       "name": "Sanz Santiago, J.",
+       "full": "Sanz Santiago, Jose Carlos",
+       "noshow": false
+      },
+      {
+       "id": "2328583",
+       "dorsal": "11",
+       "name": "Garcia Jimenez, V.",
+       "full": "Garcia Jimenez, Victor Alejandro",
+       "noshow": false
+      },
+      {
+       "id": "49040209",
+       "dorsal": "12",
+       "name": "Aragón Montero, A.",
+       "full": "Aragón Montero, Antonio",
+       "noshow": false
+      },
+      {
+       "id": "12647405",
+       "dorsal": "19",
+       "name": "Caceres Sosa, A.",
+       "full": "Caceres Sosa, Abdias Josue",
+       "noshow": false
+      },
+      {
+       "id": "28134237",
+       "dorsal": "20",
+       "name": "López Álvarez, F.",
+       "full": "López Álvarez, Francisco",
+       "noshow": false
+      }
+     ]
+    },
+    "v": {
+     "tit": [
+      {
+       "id": "27483600",
+       "dorsal": "13",
+       "name": "Touissat, I.",
+       "full": "Touissat, Ilyass",
+       "noshow": false
+      },
+      {
+       "id": "721154",
+       "dorsal": "2",
+       "name": "Camacho Crespillo, J.",
+       "full": "Camacho Crespillo, Juan Miguel",
+       "noshow": false
+      },
+      {
+       "id": "11821520",
+       "dorsal": "7",
+       "name": "Ordoñez Fernandez, O.",
+       "full": "Ordoñez Fernandez, Oscar",
+       "noshow": true
+      },
+      {
+       "id": "11821308",
+       "dorsal": "8",
+       "name": "Cabra Porras, A.",
+       "full": "Cabra Porras, Abrahan",
+       "noshow": false
+      },
+      {
+       "id": "30263302",
+       "dorsal": "11",
+       "name": "Moreno Espejo, J.",
+       "full": "Moreno Espejo, Jorge",
+       "noshow": false
+      },
+      {
+       "id": "36826516",
+       "dorsal": "14",
+       "name": "Belkora Bahdaqui, Y.",
+       "full": "Belkora Bahdaqui, Yassin",
+       "noshow": false
+      },
+      {
+       "id": "46811880",
+       "dorsal": "16",
+       "name": "Heredia Iznata, J.",
+       "full": "Heredia Iznata, Jesus",
+       "noshow": false
+      },
+      {
+       "id": "41153016",
+       "dorsal": "17",
+       "name": "Fernandez De La Fuente, F.",
+       "full": "Fernandez De La Fuente, Felix",
+       "noshow": false
+      },
+      {
+       "id": "2248715",
+       "dorsal": "18",
+       "name": "Florido Aman, F.",
+       "full": "Florido Aman, Francisco Mario",
+       "noshow": false
+      },
+      {
+       "id": "49852451",
+       "dorsal": "19",
+       "name": "Rodriguez Rodriguez, V.",
+       "full": "Rodriguez Rodriguez, Victor",
+       "noshow": false
+      },
+      {
+       "id": "8199486",
+       "dorsal": "77",
+       "name": "Camacho Trujillo, M.",
+       "full": "Camacho Trujillo, Manuel",
+       "noshow": true
+      }
+     ],
+     "sup": [
+      {
+       "id": "18826385",
+       "dorsal": "3",
+       "name": "Sanchez Perez, B.",
+       "full": "Sanchez Perez, Benjamin",
+       "noshow": false
+      },
+      {
+       "id": "18509506",
+       "dorsal": "4",
+       "name": "Otabor Rojas, P.",
+       "full": "Otabor Rojas, Patrick Osamudia",
+       "noshow": false
+      },
+      {
+       "id": "4911724",
+       "dorsal": "5",
+       "name": "Blanco Porras, J.",
+       "full": "Blanco Porras, Jose Antonio",
+       "noshow": false
+      },
+      {
+       "id": "34928647",
+       "dorsal": "6",
+       "name": "Sierra Camargo, J.",
+       "full": "Sierra Camargo, Jaime",
+       "noshow": false
+      },
+      {
+       "id": "30927246",
+       "dorsal": "9",
+       "name": "Santiago Cortes, N.",
+       "full": "Santiago Cortes, Natanael",
+       "noshow": false
+      },
+      {
+       "id": "48820256",
+       "dorsal": "12",
+       "name": "Hierrezuelo Franco, L.",
+       "full": "Hierrezuelo Franco, Leo",
+       "noshow": false
+      },
+      {
+       "id": "22427118",
+       "dorsal": "15",
+       "name": "Ekene Ekene, C.",
+       "full": "Ekene Ekene, Chison",
        "noshow": false
       }
      ]

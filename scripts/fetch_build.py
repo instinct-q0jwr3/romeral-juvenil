@@ -286,6 +286,10 @@ def main():
                 if code and url and code not in crests: crests[code]=url
     escudo_file={code:dl_crest(url,code) for code,url in crests.items()}
 
+    # Guard (29/11/2026): a 0-0 in the listing without an acta is the in-progress placeholder, not a ficha/acta score. Keep it pending.
+    for j in jornadas:
+        for m in jornadas[j]:
+            if m['gl']=='0' and m['gv']=='0' and not m.get('acta',''): m['gl']=m['gv']=''
     actas={}
     for j in jornadas:
         for m in jornadas[j]:
