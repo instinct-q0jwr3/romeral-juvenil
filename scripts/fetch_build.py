@@ -14,9 +14,12 @@ U_CMP='https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemp
 D_DEFAULT=[2,5,9,4,1,0,8,6,3,7,1,3,5,7,9,0,2,4,6,8,0,2,4,6,8,1,3,5,7,9,7,5,2,0,9,6,3,8,4,1]
 
 def fetch(name,url,minlen=5000,attempts=4):
-    import time
+    import time,os
     jar=RAW/'cookies.txt'
     p=RAW/f'{name}.html'; tmp=RAW/f'{name}.tmp'
+    if os.environ.get('RFAF_CACHE_ONLY') and p.exists() and p.stat().st_size>minlen:
+        print(f'NOTE fetch {name}: cache-only mode')
+        return p.read_text(encoding='latin-1',errors='replace')
     for attempt in range(attempts):
         if attempt: time.sleep(8*attempt)
         subprocess.run(['curl','-sL','--max-time','40','-b',str(jar),'-c',str(jar),url,'-o',str(tmp)],check=False)
