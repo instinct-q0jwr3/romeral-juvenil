@@ -18,13 +18,14 @@ def verify(data, pages):
                     card=selected[0];date=match['fecha'].replace('-','/')
                     assert date in card,f'{target}: wrong date for {match["local"]}'
                     if match['hora']: assert f'>{match["hora"]}<' in card,f'{target}: wrong time for {match["local"]}'
+                    if match.get('campo'): assert html.escape(match['campo']) in card,f'{target}: wrong venue for {match["local"]}'
                 checked+=1
     next_game=next(((j,m) for j,ms in sorted(data['jornadas'].items(),key=lambda x:int(x[0])) for m in ms if m['romeral'] and m['gl']==''),None)
     if next_game:
         j,m=next_game;block=re.search(r'<a class="bigrow rm"[^>]*>(.*?)</a>',pages['index.html'],re.S)
         assert block,'Missing next-match card'
         block=block.group(1)
-        for v in [m['local'],m['visitante'],m['fecha'].replace('-','/'),m['hora'] or 'hora por confirmar']:
+        for v in [m['local'],m['visitante'],m['fecha'].replace('-','/'),m['hora'] or 'hora por confirmar',m.get('campo','')]:
             assert html.escape(v) in block,'Next-match card disagrees with schedule'
         checked+=1
     return checked

@@ -20,6 +20,16 @@ class ScheduleTest(unittest.TestCase):
                 self.assertIn(date,pages[target],f'{target}: stale-date fixture must modify page')
                 pages[target]=pages[target].replace(date,'01/01/1900')
                 with self.assertRaises(AssertionError):verify(self.data,pages)
+    def test_conflicting_venue_rejected(self):
+        current=str(self.data['jornada_actual'])
+        match=next((m for m in self.data['jornadas'][current] if not m['gl'] and m.get('campo')),None)
+        if not match: self.skipTest('No scheduled venue on the current round yet')
+        for target in ('index.html','jornadas.html',f'jornada-{current}.html'):
+            if match['campo'] not in self.pages[target]: continue
+            with self.subTest(target=target):
+                pages=dict(self.pages)
+                pages[target]=pages[target].replace(match['campo'],'Otro recinto')
+                with self.assertRaises(AssertionError):verify(self.data,pages)
     def test_current_round_cards_required(self):
         pages=dict(self.pages)
         pages['jornadas.html']=pages['jornadas.html'].replace('class="mwrap','class="missing-match')

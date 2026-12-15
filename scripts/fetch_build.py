@@ -111,12 +111,15 @@ def parse_jornada(h,d):
         hors=[x for x in hors if x]
         fecha=hors[0] if hors else ''
         hora=hors[1] if len(hors)>1 else ''
+        romeral=TEAM_SHORT in (nl.group(2)+mv.group(2)).upper()
+        venue_link=re.search(r'<a\b[^>]*NFG_VisCampos\?[^>]*>(.*?)</a>',b,re.S|re.I) if romeral and hora and not score else None
+        venue={'campo':clean(venue_link.group(1))} if venue_link else {}
         matches.append({'local':clean(nl.group(2)),'local_code':nl.group(1),
                         'visitante':clean(mv.group(2)),'visitante_code':mv.group(1),
                         'escudo_l':ml.group(1) if ml else '','escudo_v':vv.group(1) if vv else '',
                         'gl':score[0] if score else '','gv':score[1] if score else '',
                         'fecha':fecha,'hora':hora,'acta':ma.group(1) if ma else '',
-                        'romeral':TEAM_SHORT in (nl.group(2)+mv.group(2)).upper()})
+                        'romeral':romeral,**venue})
     return matches
 
 def norm(s):
@@ -361,6 +364,20 @@ def fdate_sem(dd):
         return DIAS[d.weekday()]+' '+d.strftime('%d/%m/%Y')
     except Exception: return dd
 
+def jornada_title(j,fecha,ms):
+    # La fecha de la federación identifica la jornada, no el único día de juego.
+    scheduled=sorted({datetime.datetime.strptime(m['fecha'],'%d-%m-%Y').date() for m in ms
+                      if m.get('hora') and re.fullmatch(r'\d{2}-\d{2}-\d{4}',m.get('fecha',''))})
+    if len(scheduled)>1 and all(not m['gl'] for m in ms):
+        first,last=scheduled[0],scheduled[-1]
+        start=first.strftime('%d') if (first.year,first.month)==(last.year,last.month) else first.strftime('%d/%m/%Y')
+        return f'Jornada {j} · {start}–{last:%d/%m/%Y}'
+    return f'Jornada {j}'+(f' · {fdate(fecha)}' if fecha else '')
+
+def venue_html(m):
+    campo=m.get('campo','')
+    return f'<span class="venue">{html.escape(campo)}</span>' if campo else ''
+
 def fmt_ev(a,m):
     nl,nv=norm(m['local']),norm(m['visitante'])
     ev_l,ev_v=[],[]
@@ -419,7 +436,7 @@ def match_row(m,escudo_file,actas):
             det=evhtml
     if det:
         return f'''<details class="mwrap{rm}" name="jdet"><summary class="mrow"><span class="chev">&#9662;</span>{head}</summary>{det}</details>'''
-    return f'''<div class="mwrap{rm}"><div class="mrow">{head}</div></div>'''
+    return f'''<div class="mwrap{rm}"><div class="mrow">{head}</div>{venue_html(m)}</div>'''
 
 def tabla_html(tabla,escudo_file):
     rows=''
@@ -482,7 +499,7 @@ def render(tabla,jornadas,fechas_org,ultima,actual,escudo_file,stamp,actas):
         hora=m['hora'] if m['hora'] else 'hora por confirmar'
         blocks+=f'''<h3 class="lbl">Próximo partido</h3>
 <a class="bigrow rm" href="jornada-{j}.html"><span class="tag">J{j} · {fdate_sem(m["fecha"])} · {hora}</span>
-<span class="bigt">{html.escape(m["local"])} vs {html.escape(m["visitante"])}</span></a>'''
+<span class="bigt">{html.escape(m["local"])} vs {html.escape(m["visitante"])}</span>{venue_html(m)}</a>'''
     if rm_last:
         j,m=rm_last
         est='G' if False else ''
@@ -508,7 +525,7 @@ def render(tabla,jornadas,fechas_org,ultima,actual,escudo_file,stamp,actas):
         prevl=f'<a class="pj" href="jornada-{j-1}.html">‹ J{j-1}</a>' if j>1 else '<span class="pj off"></span>'
         nextl=f'<a class="pj" href="jornada-{j+1}.html">J{j+1} ›</a>' if j<NJ else '<span class="pj off"></span>'
         rows='\n'.join(match_row(m,escudo_file,actas) for m in ms)
-        body=f'''<div class="jnav">{prevl}<span class="jt">Jornada {j}{f" · {fdate(fo)}" if fo else ""}</span>{nextl}</div>
+        body=f'''<div class="jnav">{prevl}<span class="jt">{jornada_title(j,fo,ms)}</span>{nextl}</div>
 {rows}'''
         (OUT/f'jornada-{j}.html').write_text(page(f'Jornada {j}','jornadas.html',body),encoding='utf-8')
     # --- plantilla
@@ -531,7 +548,7 @@ def render(tabla,jornadas,fechas_org,ultima,actual,escudo_file,stamp,actas):
     nextl=f'<a class="pj" href="jornada-{actual+1}.html">J{actual+1} ›</a>' if actual<NJ else '<span class="pj off"></span>'
     rows='\n'.join(match_row(m,escudo_file,actas) for m in ms)
     body=f'''<div class="kicker">JORNADAS</div>
-<div class="jnav">{prevl}<span class="jt">Jornada {actual}{f" · {fdate(fo)}" if fo else ""}</span>{nextl}</div>
+<div class="jnav">{prevl}<span class="jt">{jornada_title(actual,fo,ms)}</span>{nextl}</div>
 {rows}
 <p class="upd">Actualizado: {stamp}</p>'''
     (OUT/'jornadas.html').write_text(page('Jornadas','jornadas.html',body),encoding='utf-8')

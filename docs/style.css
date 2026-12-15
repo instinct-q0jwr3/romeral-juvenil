@@ -115,3 +115,7 @@ details.mwrap[open] .det{border-top:1px dashed #e6e6e2;margin:0 12px;padding:8px
 .dett .xi2>div:last-child .xi .d{color:#a3a39c}
 .dett .xi .d{margin-right:5px}
 @media screen and (max-width:560px){.xi2{gap:8px}.dett .xi{font-size:11px}}
+
+/* Campo del partido del Romeral cuando la RFAF publica el horario. */
+.venue{display:block;font-size:.77rem;color:#43534b;text-align:center;padding:0 .55rem .55rem;overflow-wrap:anywhere}
+.bigrow .venue{text-align:left;padding:.12rem 0 0}

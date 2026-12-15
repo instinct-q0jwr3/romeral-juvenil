@@ -1,5 +1,5 @@
 {
- "actualizado": "13/12/2026, 22:56 CET",
+ "actualizado": "15/12/2026, 14:49 CET",
  "clasificacion": [
   {
    "pos": 1,
@@ -1467,18 +1467,19 @@
   ],
   "12": [
    {
-    "local": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
-    "local_code": "39920802",
-    "visitante": "U.D. LOS PRADOS \"A\"",
-    "visitante_code": "7523607",
-    "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002233591_Escudo_Fundaci__n_MCF.png",
-    "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000216879_ESCUDO_PRADOS.png",
+    "local": "C.D. FUTBOL ROMERAL",
+    "local_code": "2064582",
+    "visitante": "C.D. 26 DE FEBRERO",
+    "visitante_code": "847616",
+    "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002203762_IMG_2005.png",
+    "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001185325_26_FEBERO.jpg",
     "gl": "",
     "gv": "",
-    "fecha": "20-12-2026",
-    "hora": "",
+    "fecha": "19-12-2026",
+    "hora": "17:00",
     "acta": "",
-    "romeral": false
+    "romeral": true,
+    "campo": "Málaga - El Romeral Campo Municipal (F11-F7)"
    },
    {
     "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
@@ -1489,8 +1490,50 @@
     "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000455475_escudo_futbol18.jpg",
     "gl": "",
     "gv": "",
-    "fecha": "20-12-2026",
-    "hora": "",
+    "fecha": "19-12-2026",
+    "hora": "18:00",
+    "acta": "",
+    "romeral": false
+   },
+   {
+    "local": "C.D. ATHLETIC PUERTA BLANCA \"A\"",
+    "local_code": "807215",
+    "visitante": "C.D. CORTIJILLO BAZAN",
+    "visitante_code": "20065106",
+    "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001548939_Escudo_Athletic_sin_fondo.jpg",
+    "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001802717_ESCUDO_peque__o.jpg",
+    "gl": "",
+    "gv": "",
+    "fecha": "19-12-2026",
+    "hora": "18:30",
+    "acta": "",
+    "romeral": false
+   },
+   {
+    "local": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
+    "local_code": "39920802",
+    "visitante": "U.D. LOS PRADOS \"A\"",
+    "visitante_code": "7523607",
+    "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002233591_Escudo_Fundaci__n_MCF.png",
+    "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000216879_ESCUDO_PRADOS.png",
+    "gl": "",
+    "gv": "",
+    "fecha": "19-12-2026",
+    "hora": "20:00",
+    "acta": "",
+    "romeral": false
+   },
+   {
+    "local": "EF DE VELEZ FRANCISCO CASTEJON",
+    "local_code": "849615",
+    "visitante": "LA CALA C.D. \"A\"",
+    "visitante_code": "808616",
+    "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000483064_trescuartos.jpg",
+    "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001146686_escudo.jpg",
+    "gl": "",
+    "gv": "",
+    "fecha": "19-12-2026",
+    "hora": "20:00",
     "acta": "",
     "romeral": false
    },
@@ -1504,21 +1547,7 @@
     "gl": "",
     "gv": "",
     "fecha": "20-12-2026",
-    "hora": "",
-    "acta": "",
-    "romeral": false
-   },
-   {
-    "local": "C.D. ATHLETIC PUERTA BLANCA \"A\"",
-    "local_code": "807215",
-    "visitante": "C.D. CORTIJILLO BAZAN",
-    "visitante_code": "20065106",
-    "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001548939_Escudo_Athletic_sin_fondo.jpg",
-    "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001802717_ESCUDO_peque__o.jpg",
-    "gl": "",
-    "gv": "",
-    "fecha": "20-12-2026",
-    "hora": "",
+    "hora": "18:00",
     "acta": "",
     "romeral": false
    },
@@ -1532,23 +1561,9 @@
     "gl": "",
     "gv": "",
     "fecha": "20-12-2026",
-    "hora": "",
+    "hora": "19:00",
     "acta": "",
     "romeral": false
-   },
-   {
-    "local": "C.D. FUTBOL ROMERAL",
-    "local_code": "2064582",
-    "visitante": "C.D. 26 DE FEBRERO",
-    "visitante_code": "847616",
-    "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002203762_IMG_2005.png",
-    "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001185325_26_FEBERO.jpg",
-    "gl": "",
-    "gv": "",
-    "fecha": "20-12-2026",
-    "hora": "",
-    "acta": "",
-    "romeral": true
    },
    {
     "local": "CD UD DOS HERMANAS SAN ANDRES \"B\"",
@@ -1560,21 +1575,7 @@
     "gl": "",
     "gv": "",
     "fecha": "20-12-2026",
-    "hora": "",
-    "acta": "",
-    "romeral": false
-   },
-   {
-    "local": "EF DE VELEZ FRANCISCO CASTEJON",
-    "local_code": "849615",
-    "visitante": "LA CALA C.D. \"A\"",
-    "visitante_code": "808616",
-    "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000483064_trescuartos.jpg",
-    "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001146686_escudo.jpg",
-    "gl": "",
-    "gv": "",
-    "fecha": "20-12-2026",
-    "hora": "",
+    "hora": "19:30",
     "acta": "",
     "romeral": false
    }
@@ -3665,7 +3666,7 @@
   "30": "30-05-2027"
  },
  "ultima_jugada": 11,
- "jornada_actual": 11,
+ "jornada_actual": 12,
  "actas": {
   "2653727": {
    "goals": [
