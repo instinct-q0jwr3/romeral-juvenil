@@ -1,5 +1,5 @@
 {
- "actualizado": "19/12/2026, 20:45 CET",
+ "actualizado": "19/12/2026, 22:15 CET",
  "clasificacion": [
   {
    "pos": 1,
@@ -161,13 +161,13 @@
    "pos": 13,
    "equipo": "U.D. LOS PRADOS \"A\"",
    "code": "7523607",
-   "pts": "8",
-   "j": 10,
-   "g": 2,
+   "pts": "11",
+   "j": 11,
+   "g": 3,
    "e": 2,
    "p": 6,
-   "gf": "13",
-   "gc": "25",
+   "gf": "17",
+   "gc": "28",
    "romeral": false
   },
   {
@@ -175,12 +175,12 @@
    "equipo": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
    "code": "39920802",
    "pts": "6",
-   "j": 11,
+   "j": 12,
    "g": 2,
    "e": 0,
-   "p": 9,
-   "gf": "23",
-   "gc": "42",
+   "p": 10,
+   "gf": "26",
+   "gc": "46",
    "romeral": false
   },
   {
@@ -1515,11 +1515,11 @@
     "visitante_code": "7523607",
     "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002233591_Escudo_Fundaci__n_MCF.png",
     "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000216879_ESCUDO_PRADOS.png",
-    "gl": "",
-    "gv": "",
+    "gl": "3",
+    "gv": "4",
     "fecha": "19-12-2026",
     "hora": "20:00",
-    "acta": "",
+    "acta": "2653810",
     "romeral": false
    },
    {
@@ -31772,6 +31772,346 @@
        "dorsal": "30",
        "name": "Alda Gomez, V.",
        "full": "Alda Gomez, Victor",
+       "noshow": false
+      }
+     ]
+    }
+   }
+  },
+  "2653810": {
+   "goals": [
+    {
+     "side": "l",
+     "min": "4",
+     "name": "Ternero Gonzalez, A.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "33",
+     "name": "Maldonado Galea, M.",
+     "kind": " (p.)"
+    },
+    {
+     "side": "l",
+     "min": "35",
+     "name": "Mérida Mérida, R.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "36",
+     "name": "Maldonado Galea, M.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "43",
+     "name": "Zaragoza Maldonado, A.",
+     "kind": ""
+    },
+    {
+     "side": "l",
+     "min": "45",
+     "name": "Mondragon Rizzo, P.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "57",
+     "name": "Zaragoza Maldonado, A.",
+     "kind": ""
+    }
+   ],
+   "cards": [
+    {
+     "team": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
+     "min": "35",
+     "name": "Otaola Ramos, M.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
+     "min": "38",
+     "name": "Ternero Gonzalez, A.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
+     "min": "42",
+     "name": "Rico Capitan, L.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
+     "min": "79",
+     "name": "Logiacono, R.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
+     "min": "79",
+     "name": "Grande Borrego, J.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
+     "min": "89",
+     "name": "Garcia Perez, E.",
+     "kind": "roja"
+    },
+    {
+     "team": "U.D. LOS PRADOS A",
+     "min": "25",
+     "name": "Jurado Martin, A.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "U.D. LOS PRADOS A",
+     "min": "76",
+     "name": "Gonzalez Triguero, F.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "U.D. LOS PRADOS A",
+     "min": "83",
+     "name": "Romero Morales, D.",
+     "kind": "amarilla"
+    }
+   ],
+   "lineups": {
+    "l": {
+     "tit": [
+      {
+       "id": "12076057",
+       "dorsal": "1",
+       "name": "Mancebo Castaño, S.",
+       "full": "Mancebo Castaño, Sandro",
+       "noshow": false
+      },
+      {
+       "id": "8512697",
+       "dorsal": "2",
+       "name": "Alarcon Enciso, J.",
+       "full": "Alarcon Enciso, Jose",
+       "noshow": false
+      },
+      {
+       "id": "2280082",
+       "dorsal": "5",
+       "name": "Martin Moreno, J.",
+       "full": "Martin Moreno, Juan Francisco",
+       "noshow": false
+      },
+      {
+       "id": "19851037",
+       "dorsal": "6",
+       "name": "Adams Salcedo, S.",
+       "full": "Adams Salcedo, Sergio",
+       "noshow": true
+      },
+      {
+       "id": "8374584",
+       "dorsal": "9",
+       "name": "Ternero Gonzalez, A.",
+       "full": "Ternero Gonzalez, Alejandro",
+       "noshow": false
+      },
+      {
+       "id": "18691157",
+       "dorsal": "10",
+       "name": "Gomez Ponce, M.",
+       "full": "Gomez Ponce, Marcos",
+       "noshow": false
+      },
+      {
+       "id": "27053650",
+       "dorsal": "11",
+       "name": "Mondragon Rizzo, P.",
+       "full": "Mondragon Rizzo, Pablo",
+       "noshow": false
+      },
+      {
+       "id": "6957069",
+       "dorsal": "14",
+       "name": "Jurado Barbeito, S.",
+       "full": "Jurado Barbeito, Samuel",
+       "noshow": false
+      },
+      {
+       "id": "15164338",
+       "dorsal": "16",
+       "name": "Otaola Ramos, M.",
+       "full": "Otaola Ramos, Mario",
+       "noshow": false
+      },
+      {
+       "id": "15820698",
+       "dorsal": "28",
+       "name": "Mérida Mérida, R.",
+       "full": "Mérida Mérida, Rodrigo",
+       "noshow": true
+      },
+      {
+       "id": "29845459",
+       "dorsal": "41",
+       "name": "Rico Capitan, L.",
+       "full": "Rico Capitan, Luis Miguel",
+       "noshow": true
+      }
+     ],
+     "sup": [
+      {
+       "id": "36441534",
+       "dorsal": "24",
+       "name": "Rivas Quesada, F.",
+       "full": "Rivas Quesada, Fernando",
+       "noshow": false
+      },
+      {
+       "id": "27304114",
+       "dorsal": "26",
+       "name": "De La Cruz Oliver, M.",
+       "full": "De La Cruz Oliver, Miguel",
+       "noshow": false
+      },
+      {
+       "id": "5213688",
+       "dorsal": "29",
+       "name": "Garcia Jimenez, K.",
+       "full": "Garcia Jimenez, Kristhian",
+       "noshow": false
+      },
+      {
+       "id": "14945159",
+       "dorsal": "34",
+       "name": "Calvo Galvez, D.",
+       "full": "Calvo Galvez, Daniel",
+       "noshow": false
+      },
+      {
+       "id": "27304155",
+       "dorsal": "36",
+       "name": "De La Cruz Oliver, J.",
+       "full": "De La Cruz Oliver, Juan",
+       "noshow": false
+      }
+     ]
+    },
+    "v": {
+     "tit": [
+      {
+       "id": "30918044",
+       "dorsal": "23",
+       "name": "Diaz Ruiz, M.",
+       "full": "Diaz Ruiz, Marcos",
+       "noshow": false
+      },
+      {
+       "id": "4328959",
+       "dorsal": "3",
+       "name": "Dike Dominguez, O.",
+       "full": "Dike Dominguez, Obinna",
+       "noshow": false
+      },
+      {
+       "id": "4859125",
+       "dorsal": "4",
+       "name": "Romero Morales, D.",
+       "full": "Romero Morales, Dario",
+       "noshow": false
+      },
+      {
+       "id": "8327853",
+       "dorsal": "5",
+       "name": "Jaime Carrillo, D.",
+       "full": "Jaime Carrillo, Dario",
+       "noshow": false
+      },
+      {
+       "id": "2064905",
+       "dorsal": "6",
+       "name": "Fall Marfil, O.",
+       "full": "Fall Marfil, Omar",
+       "noshow": false
+      },
+      {
+       "id": "2211248",
+       "dorsal": "10",
+       "name": "Maldonado Galea, M.",
+       "full": "Maldonado Galea, Mario",
+       "noshow": false
+      },
+      {
+       "id": "2211334",
+       "dorsal": "11",
+       "name": "Jurado Martin, A.",
+       "full": "Jurado Martin, Alvaro Tomas",
+       "noshow": true
+      },
+      {
+       "id": "16136271",
+       "dorsal": "15",
+       "name": "López Roldán, M.",
+       "full": "López Roldán, Manuel",
+       "noshow": false
+      },
+      {
+       "id": "49828611",
+       "dorsal": "20",
+       "name": "Ouqebli, A.",
+       "full": "Ouqebli, Adam",
+       "noshow": false
+      },
+      {
+       "id": "2345537",
+       "dorsal": "22",
+       "name": "Abello Fernandez, U.",
+       "full": "Abello Fernandez, Unai",
+       "noshow": false
+      },
+      {
+       "id": "11384192",
+       "dorsal": "77",
+       "name": "Gonzalez Triguero, F.",
+       "full": "Gonzalez Triguero, Francisco",
+       "noshow": false
+      }
+     ],
+     "sup": [
+      {
+       "id": "38453999",
+       "dorsal": "2",
+       "name": "Kaddoumi Bahdaoui, A.",
+       "full": "Kaddoumi Bahdaoui, Anas",
+       "noshow": false
+      },
+      {
+       "id": "8306501",
+       "dorsal": "7",
+       "name": "Zaragoza Maldonado, A.",
+       "full": "Zaragoza Maldonado, Antonio",
+       "noshow": false
+      },
+      {
+       "id": "8108285",
+       "dorsal": "8",
+       "name": "Bueno Alcaide, I.",
+       "full": "Bueno Alcaide, Ismael",
+       "noshow": false
+      },
+      {
+       "id": "4922368",
+       "dorsal": "9",
+       "name": "Sanchez Rodriguez, I.",
+       "full": "Sanchez Rodriguez, Iker",
+       "noshow": false
+      },
+      {
+       "id": "19563076",
+       "dorsal": "16",
+       "name": "Abdeselam Ruiz, I.",
+       "full": "Abdeselam Ruiz, Ismael",
        "noshow": false
       }
      ]
