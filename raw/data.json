@@ -1,5 +1,5 @@
 {
- "actualizado": "16/12/2026, 12:09 CET",
+ "actualizado": "19/12/2026, 19:13 CET",
  "clasificacion": [
   {
    "pos": 1,
@@ -16,6 +16,19 @@
   },
   {
    "pos": 2,
+   "equipo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\"",
+   "code": "39001729",
+   "pts": "27",
+   "j": 12,
+   "g": 9,
+   "e": 0,
+   "p": 3,
+   "gf": "39",
+   "gc": "22",
+   "romeral": false
+  },
+  {
+   "pos": 3,
    "equipo": "C.D. CHURRIANA",
    "code": "802816",
    "pts": "25",
@@ -25,19 +38,6 @@
    "p": 1,
    "gf": "45",
    "gc": "13",
-   "romeral": false
-  },
-  {
-   "pos": 3,
-   "equipo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\"",
-   "code": "39001729",
-   "pts": "24",
-   "j": 11,
-   "g": 8,
-   "e": 0,
-   "p": 3,
-   "gf": "37",
-   "gc": "22",
    "romeral": false
   },
   {
@@ -55,19 +55,6 @@
   },
   {
    "pos": 5,
-   "equipo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
-   "code": "800916",
-   "pts": "19",
-   "j": 11,
-   "g": 6,
-   "e": 1,
-   "p": 4,
-   "gf": "26",
-   "gc": "16",
-   "romeral": false
-  },
-  {
-   "pos": 6,
    "equipo": "CD UD DOS HERMANAS SAN ANDRES \"B\"",
    "code": "828217",
    "pts": "19",
@@ -77,6 +64,19 @@
    "p": 4,
    "gf": "34",
    "gc": "25",
+   "romeral": false
+  },
+  {
+   "pos": 6,
+   "equipo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
+   "code": "800916",
+   "pts": "19",
+   "j": 12,
+   "g": 6,
+   "e": 1,
+   "p": 5,
+   "gf": "26",
+   "gc": "18",
    "romeral": false
   },
   {
@@ -120,19 +120,32 @@
   },
   {
    "pos": 10,
-   "equipo": "C.D. FUTBOL ROMERAL",
-   "code": "2064582",
-   "pts": "13",
-   "j": 11,
+   "equipo": "C.D. 26 DE FEBRERO",
+   "code": "847616",
+   "pts": "14",
+   "j": 12,
    "g": 4,
-   "e": 1,
+   "e": 2,
    "p": 6,
-   "gf": "22",
-   "gc": "26",
-   "romeral": true
+   "gf": "28",
+   "gc": "41",
+   "romeral": false
   },
   {
    "pos": 11,
+   "equipo": "C.D. FUTBOL ROMERAL",
+   "code": "2064582",
+   "pts": "13",
+   "j": 12,
+   "g": 4,
+   "e": 1,
+   "p": 7,
+   "gf": "23",
+   "gc": "29",
+   "romeral": true
+  },
+  {
+   "pos": 12,
    "equipo": "A.D. MALAKA C.F. \"A\"",
    "code": "814417",
    "pts": "11",
@@ -142,19 +155,6 @@
    "p": 6,
    "gf": "25",
    "gc": "31",
-   "romeral": false
-  },
-  {
-   "pos": 12,
-   "equipo": "C.D. 26 DE FEBRERO",
-   "code": "847616",
-   "pts": "11",
-   "j": 11,
-   "g": 3,
-   "e": 2,
-   "p": 6,
-   "gf": "25",
-   "gc": "40",
    "romeral": false
   },
   {
@@ -1473,13 +1473,12 @@
     "visitante_code": "847616",
     "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0002203762_IMG_2005.png",
     "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001185325_26_FEBERO.jpg",
-    "gl": "",
-    "gv": "",
+    "gl": "1",
+    "gv": "3",
     "fecha": "19-12-2026",
     "hora": "17:00",
-    "acta": "",
-    "romeral": true,
-    "campo": "Málaga - El Romeral Campo Municipal (F11-F7)"
+    "acta": "2653815",
+    "romeral": true
    },
    {
     "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
@@ -3665,7 +3664,7 @@
   "29": "23-05-2027",
   "30": "30-05-2027"
  },
- "ultima_jugada": 11,
+ "ultima_jugada": 12,
  "jornada_actual": 12,
  "actas": {
   "2653727": {
@@ -30845,6 +30844,320 @@
        "dorsal": "77",
        "name": "Muñoz Conde, H.",
        "full": "Muñoz Conde, Hugo",
+       "noshow": false
+      }
+     ]
+    }
+   }
+  },
+  "2653815": {
+   "goals": [
+    {
+     "side": "v",
+     "min": "5",
+     "name": "Camacho Trujillo, M.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "40",
+     "name": "Ekene Ekene, C.",
+     "kind": ""
+    },
+    {
+     "side": "l",
+     "min": "77",
+     "name": "Medina Moreno, H.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "79",
+     "name": "Ekechukwu, C.",
+     "kind": ""
+    }
+   ],
+   "cards": [
+    {
+     "team": "C.D. FUTBOL ROMERAL",
+     "min": "84",
+     "name": "Fernandez Fortes, S.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "C.D. 26 DE FEBRERO",
+     "min": "9",
+     "name": "Cabra Porras, A.",
+     "kind": "roja"
+    },
+    {
+     "team": "C.D. 26 DE FEBRERO",
+     "min": "41",
+     "name": "Ordoñez Fernandez, O.",
+     "kind": "amarilla"
+    }
+   ],
+   "lineups": {
+    "l": {
+     "tit": [
+      {
+       "id": "15636970",
+       "dorsal": "1",
+       "name": "Rodríguez Oncina, F.",
+       "full": "Rodríguez Oncina, Felix",
+       "noshow": false
+      },
+      {
+       "id": "11763515",
+       "dorsal": "4",
+       "name": "Barroso Gonzalez, G.",
+       "full": "Barroso Gonzalez, Gonzalo",
+       "noshow": false
+      },
+      {
+       "id": "2064899",
+       "dorsal": "7",
+       "name": "Medina Moreno, H.",
+       "full": "Medina Moreno, Hugo",
+       "noshow": true
+      },
+      {
+       "id": "27406877",
+       "dorsal": "8",
+       "name": "Martin Del Cid, I.",
+       "full": "Martin Del Cid, Ignacio",
+       "noshow": false
+      },
+      {
+       "id": "2008549",
+       "dorsal": "10",
+       "name": "Lorca Leiva, C.",
+       "full": "Lorca Leiva, Christian",
+       "noshow": true
+      },
+      {
+       "id": "14824355",
+       "dorsal": "15",
+       "name": "Marin Morales, J.",
+       "full": "Marin Morales, Joaquin",
+       "noshow": false
+      },
+      {
+       "id": "53509",
+       "dorsal": "18",
+       "name": "Luque Fernandez, M.",
+       "full": "Luque Fernandez, Marcos",
+       "noshow": true
+      },
+      {
+       "id": "2393656",
+       "dorsal": "22",
+       "name": "Gonzalez Martin, J.",
+       "full": "Gonzalez Martin, Javier",
+       "noshow": false
+      },
+      {
+       "id": "8363919",
+       "dorsal": "23",
+       "name": "Gomez Hernandez, N.",
+       "full": "Gomez Hernandez, Nicolas",
+       "noshow": false
+      },
+      {
+       "id": "2121322",
+       "dorsal": "24",
+       "name": "Romero Galan, L.",
+       "full": "Romero Galan, Lucas",
+       "noshow": false
+      },
+      {
+       "id": "2053076",
+       "dorsal": "28",
+       "name": "Garcia Amor, M.",
+       "full": "Garcia Amor, Manuel",
+       "noshow": false
+      }
+     ],
+     "sup": [
+      {
+       "id": "19048326",
+       "dorsal": "11",
+       "name": "Del Valle Zamora, F.",
+       "full": "Del Valle Zamora, Fernando",
+       "noshow": false
+      },
+      {
+       "id": "31940564",
+       "dorsal": "13",
+       "name": "Dengra Cea, M.",
+       "full": "Dengra Cea, Mateo",
+       "noshow": false
+      },
+      {
+       "id": "18829865",
+       "dorsal": "14",
+       "name": "Mendez López, J.",
+       "full": "Mendez López, Jorge",
+       "noshow": false
+      },
+      {
+       "id": "26784547",
+       "dorsal": "17",
+       "name": "Olmedo Pacheco, I.",
+       "full": "Olmedo Pacheco, Ivan",
+       "noshow": false
+      },
+      {
+       "id": "25391015",
+       "dorsal": "19",
+       "name": "Olea Martín, I.",
+       "full": "Olea Martín, Israel",
+       "noshow": false
+      },
+      {
+       "id": "15274581",
+       "dorsal": "20",
+       "name": "Parra Perez, A.",
+       "full": "Parra Perez, Alejandro",
+       "noshow": false
+      },
+      {
+       "id": "2276204",
+       "dorsal": "80",
+       "name": "Fernandez Fortes, S.",
+       "full": "Fernandez Fortes, Saul",
+       "noshow": false
+      }
+     ]
+    },
+    "v": {
+     "tit": [
+      {
+       "id": "47556854",
+       "dorsal": "13",
+       "name": "Ramos Caldeira, M.",
+       "full": "Ramos Caldeira, Miguel",
+       "noshow": false
+      },
+      {
+       "id": "721154",
+       "dorsal": "2",
+       "name": "Camacho Crespillo, J.",
+       "full": "Camacho Crespillo, Juan Miguel",
+       "noshow": false
+      },
+      {
+       "id": "26964523",
+       "dorsal": "4",
+       "name": "Alot Bazalo, O.",
+       "full": "Alot Bazalo, Oliver",
+       "noshow": false
+      },
+      {
+       "id": "18509506",
+       "dorsal": "5",
+       "name": "Otabor Rojas, P.",
+       "full": "Otabor Rojas, Patrick Osamudia",
+       "noshow": false
+      },
+      {
+       "id": "46811880",
+       "dorsal": "6",
+       "name": "Heredia Iznata, J.",
+       "full": "Heredia Iznata, Jesus",
+       "noshow": false
+      },
+      {
+       "id": "11821520",
+       "dorsal": "7",
+       "name": "Ordoñez Fernandez, O.",
+       "full": "Ordoñez Fernandez, Oscar",
+       "noshow": true
+      },
+      {
+       "id": "11821308",
+       "dorsal": "8",
+       "name": "Cabra Porras, A.",
+       "full": "Cabra Porras, Abrahan",
+       "noshow": false
+      },
+      {
+       "id": "4911724",
+       "dorsal": "11",
+       "name": "Blanco Porras, J.",
+       "full": "Blanco Porras, Jose Antonio",
+       "noshow": false
+      },
+      {
+       "id": "36826516",
+       "dorsal": "14",
+       "name": "Belkora Bahdaqui, Y.",
+       "full": "Belkora Bahdaqui, Yassin",
+       "noshow": false
+      },
+      {
+       "id": "8199486",
+       "dorsal": "16",
+       "name": "Camacho Trujillo, M.",
+       "full": "Camacho Trujillo, Manuel",
+       "noshow": true
+      },
+      {
+       "id": "41153016",
+       "dorsal": "17",
+       "name": "Fernandez De La Fuente, F.",
+       "full": "Fernandez De La Fuente, Felix",
+       "noshow": false
+      }
+     ],
+     "sup": [
+      {
+       "id": "49901608",
+       "dorsal": "1",
+       "name": "Gssaiar Shaita, Y.",
+       "full": "Gssaiar Shaita, Youssef",
+       "noshow": false
+      },
+      {
+       "id": "18826385",
+       "dorsal": "3",
+       "name": "Sanchez Perez, B.",
+       "full": "Sanchez Perez, Benjamin",
+       "noshow": false
+      },
+      {
+       "id": "30263302",
+       "dorsal": "9",
+       "name": "Moreno Espejo, J.",
+       "full": "Moreno Espejo, Jorge",
+       "noshow": false
+      },
+      {
+       "id": "22427118",
+       "dorsal": "15",
+       "name": "Ekene Ekene, C.",
+       "full": "Ekene Ekene, Chison",
+       "noshow": false
+      },
+      {
+       "id": "49852451",
+       "dorsal": "18",
+       "name": "Rodriguez Rodriguez, V.",
+       "full": "Rodriguez Rodriguez, Victor",
+       "noshow": false
+      },
+      {
+       "id": "15393827",
+       "dorsal": "19",
+       "name": "Fernandez De La Fuente, M.",
+       "full": "Fernandez De La Fuente, Miguel",
+       "noshow": false
+      },
+      {
+       "id": "36338417",
+       "dorsal": "77",
+       "name": "Ekechukwu, C.",
+       "full": "Ekechukwu, Christian Chigozie",
        "noshow": false
       }
      ]
