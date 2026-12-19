@@ -526,7 +526,8 @@ def render(tabla,jornadas,fechas_org,ultima,actual,escudo_file,stamp,actas):
         nextl=f'<a class="pj" href="jornada-{j+1}.html">J{j+1} ›</a>' if j<NJ else '<span class="pj off"></span>'
         rows='\n'.join(match_row(m,escudo_file,actas) for m in ms)
         body=f'''<div class="jnav">{prevl}<span class="jt">{jornada_title(j,fo,ms)}</span>{nextl}</div>
-{rows}'''
+{rows}
+<p class="upd">Actualizado: {stamp}</p>'''
         (OUT/f'jornada-{j}.html').write_text(page(f'Jornada {j}','jornadas.html',body),encoding='utf-8')
     # --- plantilla
     pr=plantilla_rows(jornadas,actas)

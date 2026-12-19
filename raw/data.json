@@ -1,5 +1,5 @@
 {
- "actualizado": "19/12/2026, 19:13 CET",
+ "actualizado": "19/12/2026, 20:45 CET",
  "clasificacion": [
   {
    "pos": 1,
@@ -16,19 +16,6 @@
   },
   {
    "pos": 2,
-   "equipo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\"",
-   "code": "39001729",
-   "pts": "27",
-   "j": 12,
-   "g": 9,
-   "e": 0,
-   "p": 3,
-   "gf": "39",
-   "gc": "22",
-   "romeral": false
-  },
-  {
-   "pos": 3,
    "equipo": "C.D. CHURRIANA",
    "code": "802816",
    "pts": "25",
@@ -38,6 +25,19 @@
    "p": 1,
    "gf": "45",
    "gc": "13",
+   "romeral": false
+  },
+  {
+   "pos": 3,
+   "equipo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\"",
+   "code": "39001729",
+   "pts": "25",
+   "j": 12,
+   "g": 8,
+   "e": 1,
+   "p": 3,
+   "gf": "39",
+   "gc": "24",
    "romeral": false
   },
   {
@@ -55,6 +55,19 @@
   },
   {
    "pos": 5,
+   "equipo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
+   "code": "800916",
+   "pts": "20",
+   "j": 12,
+   "g": 6,
+   "e": 2,
+   "p": 4,
+   "gf": "28",
+   "gc": "18",
+   "romeral": false
+  },
+  {
+   "pos": 6,
    "equipo": "CD UD DOS HERMANAS SAN ANDRES \"B\"",
    "code": "828217",
    "pts": "19",
@@ -67,29 +80,16 @@
    "romeral": false
   },
   {
-   "pos": 6,
-   "equipo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
-   "code": "800916",
+   "pos": 7,
+   "equipo": "C.D. CORTIJILLO BAZAN",
+   "code": "20065106",
    "pts": "19",
    "j": 12,
    "g": 6,
    "e": 1,
    "p": 5,
-   "gf": "26",
-   "gc": "18",
-   "romeral": false
-  },
-  {
-   "pos": 7,
-   "equipo": "C.D. CORTIJILLO BAZAN",
-   "code": "20065106",
-   "pts": "16",
-   "j": 11,
-   "g": 5,
-   "e": 1,
-   "p": 5,
-   "gf": "35",
-   "gc": "36",
+   "gf": "40",
+   "gc": "37",
    "romeral": false
   },
   {
@@ -201,12 +201,12 @@
    "equipo": "C.D. ATHLETIC PUERTA BLANCA \"A\"",
    "code": "807215",
    "pts": "5",
-   "j": 11,
+   "j": 12,
    "g": 1,
    "e": 2,
-   "p": 8,
-   "gf": "12",
-   "gc": "31",
+   "p": 9,
+   "gf": "13",
+   "gc": "36",
    "romeral": false
   }
  ],
@@ -1487,11 +1487,11 @@
     "visitante_code": "39001729",
     "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000643486_ESCUDO_BUENO.jpg",
     "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000455475_escudo_futbol18.jpg",
-    "gl": "",
-    "gv": "",
+    "gl": "2",
+    "gv": "2",
     "fecha": "19-12-2026",
-    "hora": "18:00",
-    "acta": "",
+    "hora": "18:06",
+    "acta": "2653811",
     "romeral": false
    },
    {
@@ -1501,11 +1501,11 @@
     "visitante_code": "20065106",
     "escudo_l": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001548939_Escudo_Athletic_sin_fondo.jpg",
     "escudo_v": "https://rfaf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001802717_ESCUDO_peque__o.jpg",
-    "gl": "",
-    "gv": "",
+    "gl": "1",
+    "gv": "5",
     "fecha": "19-12-2026",
     "hora": "18:30",
-    "acta": "",
+    "acta": "2653813",
     "romeral": false
    },
    {
@@ -31158,6 +31158,620 @@
        "dorsal": "77",
        "name": "Ekechukwu, C.",
        "full": "Ekechukwu, Christian Chigozie",
+       "noshow": false
+      }
+     ]
+    }
+   }
+  },
+  "2653811": {
+   "goals": [
+    {
+     "side": "v",
+     "min": "6",
+     "name": "Iranzo Tadeo, R.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "40",
+     "name": "Arrebola Santos, C.",
+     "kind": ""
+    },
+    {
+     "side": "l",
+     "min": "61",
+     "name": "Arroyo Aguilar, H.",
+     "kind": ""
+    },
+    {
+     "side": "l",
+     "min": "82",
+     "name": "Romero Rodriguez, D.",
+     "kind": ""
+    }
+   ],
+   "cards": [
+    {
+     "team": "PTO.MALAGUEÑO CDAD.JARDIN G.I. A",
+     "min": "19",
+     "name": "Musa Bravo, L.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "PTO.MALAGUEÑO CDAD.JARDIN G.I. A",
+     "min": "61",
+     "name": "Congo Barchue, J.",
+     "kind": "roja"
+    },
+    {
+     "team": "PTO.MALAGUEÑO CDAD.JARDIN G.I. A",
+     "min": "78",
+     "name": "Arroyo Aguilar, H.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "PTO.MALAGUEÑO CDAD.JARDIN G.I. A",
+     "min": "89",
+     "name": "Musa Bravo, L.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS B",
+     "min": "30",
+     "name": "Zaragoza Ruiz, J.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS B",
+     "min": "57",
+     "name": "Nuñez Rojas, H.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS B",
+     "min": "61",
+     "name": "Valle Pigni, D.",
+     "kind": "roja"
+    },
+    {
+     "team": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS B",
+     "min": "85",
+     "name": "Arrebola Santos, C.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS B",
+     "min": "89",
+     "name": "Iranzo Tadeo, R.",
+     "kind": "amarilla"
+    },
+    {
+     "team": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS B",
+     "min": "89",
+     "name": "Arrebola Santos, C.",
+     "kind": "amarilla"
+    }
+   ],
+   "lineups": {
+    "l": {
+     "tit": [
+      {
+       "id": "7923958",
+       "dorsal": "25",
+       "name": "Ardila Ballesteros, A.",
+       "full": "Ardila Ballesteros, Alejandro",
+       "noshow": false
+      },
+      {
+       "id": "4774364",
+       "dorsal": "2",
+       "name": "Arroyo Aguilar, H.",
+       "full": "Arroyo Aguilar, Hugo",
+       "noshow": false
+      },
+      {
+       "id": "2328602",
+       "dorsal": "3",
+       "name": "Romero Florido, T.",
+       "full": "Romero Florido, Tomas",
+       "noshow": false
+      },
+      {
+       "id": "14551517",
+       "dorsal": "7",
+       "name": "Portillo Sanchez, J.",
+       "full": "Portillo Sanchez, Jose Ignacio",
+       "noshow": false
+      },
+      {
+       "id": "18429583",
+       "dorsal": "8",
+       "name": "Contreras Bolaño, M.",
+       "full": "Contreras Bolaño, Máximo Emanuel",
+       "noshow": false
+      },
+      {
+       "id": "2277838",
+       "dorsal": "9",
+       "name": "Fernandez Ruiz, D.",
+       "full": "Fernandez Ruiz, Dario",
+       "noshow": false
+      },
+      {
+       "id": "11714602",
+       "dorsal": "11",
+       "name": "Ramirez Coronado, J.",
+       "full": "Ramirez Coronado, Jose",
+       "noshow": false
+      },
+      {
+       "id": "5014531",
+       "dorsal": "16",
+       "name": "Peinado Chavez, A.",
+       "full": "Peinado Chavez, Alejandro",
+       "noshow": false
+      },
+      {
+       "id": "14614154",
+       "dorsal": "21",
+       "name": "Musa Bravo, L.",
+       "full": "Musa Bravo, Lukman Joseph",
+       "noshow": false
+      },
+      {
+       "id": "8031507",
+       "dorsal": "22",
+       "name": "Carretero Salinas, M.",
+       "full": "Carretero Salinas, Mario",
+       "noshow": false
+      },
+      {
+       "id": "2188150",
+       "dorsal": "23",
+       "name": "Reina Ramos, M.",
+       "full": "Reina Ramos, Marcos",
+       "noshow": false
+      }
+     ],
+     "sup": [
+      {
+       "id": "11799921",
+       "dorsal": "24",
+       "name": "Congo Barchue, J.",
+       "full": "Congo Barchue, Joelson Manuel",
+       "noshow": false
+      },
+      {
+       "id": "4902444",
+       "dorsal": "29",
+       "name": "Romero Rodriguez, D.",
+       "full": "Romero Rodriguez, Dylan",
+       "noshow": false
+      },
+      {
+       "id": "18688938",
+       "dorsal": "52",
+       "name": "Morales Romero, I.",
+       "full": "Morales Romero, Israel",
+       "noshow": false
+      }
+     ]
+    },
+    "v": {
+     "tit": [
+      {
+       "id": "11495204",
+       "dorsal": "1",
+       "name": "Fortes Romero, A.",
+       "full": "Fortes Romero, Aitor",
+       "noshow": false
+      },
+      {
+       "id": "8203736",
+       "dorsal": "2",
+       "name": "Valle Pigni, D.",
+       "full": "Valle Pigni, David",
+       "noshow": false
+      },
+      {
+       "id": "30554522",
+       "dorsal": "3",
+       "name": "Vega Sanchez, H.",
+       "full": "Vega Sanchez, Hugo",
+       "noshow": false
+      },
+      {
+       "id": "8751654",
+       "dorsal": "4",
+       "name": "Campos Martin, G.",
+       "full": "Campos Martin, Guillermo",
+       "noshow": false
+      },
+      {
+       "id": "16004787",
+       "dorsal": "5",
+       "name": "Gómez Ramírez, D.",
+       "full": "Gómez Ramírez, Dario",
+       "noshow": false
+      },
+      {
+       "id": "12311212",
+       "dorsal": "6",
+       "name": "Zaragoza Ruiz, J.",
+       "full": "Zaragoza Ruiz, Juan Diego",
+       "noshow": false
+      },
+      {
+       "id": "8766607",
+       "dorsal": "7",
+       "name": "Del Vecchio Tilli, V.",
+       "full": "Del Vecchio Tilli, Valentino",
+       "noshow": false
+      },
+      {
+       "id": "44477746",
+       "dorsal": "8",
+       "name": "Alonso Manzano, A.",
+       "full": "Alonso Manzano, Alvaro",
+       "noshow": false
+      },
+      {
+       "id": "30978412",
+       "dorsal": "9",
+       "name": "Iranzo Tadeo, R.",
+       "full": "Iranzo Tadeo, Raul",
+       "noshow": false
+      },
+      {
+       "id": "4884888",
+       "dorsal": "10",
+       "name": "Gomez Benavides, Y.",
+       "full": "Gomez Benavides, Yomar",
+       "noshow": false
+      },
+      {
+       "id": "48686959",
+       "dorsal": "11",
+       "name": "Arrebola Santos, C.",
+       "full": "Arrebola Santos, Christian",
+       "noshow": false
+      }
+     ],
+     "sup": [
+      {
+       "id": "21201686",
+       "dorsal": "13",
+       "name": "Torres Sedeño, M.",
+       "full": "Torres Sedeño, Mario",
+       "noshow": false
+      },
+      {
+       "id": "8695415",
+       "dorsal": "12",
+       "name": "Tantoun Azzouadi, O.",
+       "full": "Tantoun Azzouadi, Oussama",
+       "noshow": false
+      },
+      {
+       "id": "11840230",
+       "dorsal": "14",
+       "name": "Nuñez Rojas, H.",
+       "full": "Nuñez Rojas, Hugo",
+       "noshow": false
+      },
+      {
+       "id": "7408314",
+       "dorsal": "15",
+       "name": "Jimenez Duarte, I.",
+       "full": "Jimenez Duarte, Iker",
+       "noshow": false
+      },
+      {
+       "id": "11972892",
+       "dorsal": "16",
+       "name": "Blanco Valenzuela, I.",
+       "full": "Blanco Valenzuela, Iker",
+       "noshow": false
+      },
+      {
+       "id": "8204571",
+       "dorsal": "17",
+       "name": "Platero Rodriguez, C.",
+       "full": "Platero Rodriguez, Cristian",
+       "noshow": true
+      },
+      {
+       "id": "8283034",
+       "dorsal": "18",
+       "name": "Tovar Rojas, J.",
+       "full": "Tovar Rojas, Jose Luis",
+       "noshow": false
+      }
+     ]
+    }
+   }
+  },
+  "2653813": {
+   "goals": [
+    {
+     "side": "l",
+     "min": "12",
+     "name": "Muñoz Conde, H.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "19",
+     "name": "Pasion Lopez, J.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "53",
+     "name": "Palomo Ruiz, J.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "64",
+     "name": "Elias Gomez, S.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "69",
+     "name": "Elias Gomez, S.",
+     "kind": ""
+    },
+    {
+     "side": "v",
+     "min": "76",
+     "name": "Elias Gomez, S.",
+     "kind": ""
+    }
+   ],
+   "cards": [],
+   "lineups": {
+    "l": {
+     "tit": [
+      {
+       "id": "4865816",
+       "dorsal": "1",
+       "name": "Arroyo Delgado, R.",
+       "full": "Arroyo Delgado, Raul",
+       "noshow": false
+      },
+      {
+       "id": "92089",
+       "dorsal": "4",
+       "name": "Guerrero Conejo, A.",
+       "full": "Guerrero Conejo, Adrian",
+       "noshow": false
+      },
+      {
+       "id": "49040353",
+       "dorsal": "6",
+       "name": "Carrasco Carballo, R.",
+       "full": "Carrasco Carballo, Raul",
+       "noshow": false
+      },
+      {
+       "id": "11921715",
+       "dorsal": "7",
+       "name": "Corrales Ruiz, F.",
+       "full": "Corrales Ruiz, Francisco",
+       "noshow": false
+      },
+      {
+       "id": "11711249",
+       "dorsal": "8",
+       "name": "Gutierrez Jerez, H.",
+       "full": "Gutierrez Jerez, Hector",
+       "noshow": false
+      },
+      {
+       "id": "53350",
+       "dorsal": "10",
+       "name": "Florido Bonilla, I.",
+       "full": "Florido Bonilla, Ivan",
+       "noshow": false
+      },
+      {
+       "id": "2204436",
+       "dorsal": "14",
+       "name": "Díaz Rosa, J.",
+       "full": "Díaz Rosa, José Francisco",
+       "noshow": false
+      },
+      {
+       "id": "15341363",
+       "dorsal": "15",
+       "name": "Osifo Osifo, M.",
+       "full": "Osifo Osifo, Michael Divinity",
+       "noshow": false
+      },
+      {
+       "id": "2282446",
+       "dorsal": "21",
+       "name": "Gonzalez Camero, L.",
+       "full": "Gonzalez Camero, Leo",
+       "noshow": false
+      },
+      {
+       "id": "49181370",
+       "dorsal": "22",
+       "name": "Gonzalez Faura, R.",
+       "full": "Gonzalez Faura, Ruben",
+       "noshow": false
+      },
+      {
+       "id": "10607212",
+       "dorsal": "77",
+       "name": "Muñoz Conde, H.",
+       "full": "Muñoz Conde, Hugo",
+       "noshow": false
+      }
+     ],
+     "sup": [
+      {
+       "id": "30920700",
+       "dorsal": "5",
+       "name": "Rico Lopez, H.",
+       "full": "Rico Lopez, Hugo",
+       "noshow": false
+      },
+      {
+       "id": "2328583",
+       "dorsal": "11",
+       "name": "Garcia Jimenez, V.",
+       "full": "Garcia Jimenez, Victor Alejandro",
+       "noshow": false
+      },
+      {
+       "id": "49040209",
+       "dorsal": "12",
+       "name": "Aragón Montero, A.",
+       "full": "Aragón Montero, Antonio",
+       "noshow": false
+      },
+      {
+       "id": "8498395",
+       "dorsal": "13",
+       "name": "Moreno Caturla, M.",
+       "full": "Moreno Caturla, Miguel",
+       "noshow": false
+      },
+      {
+       "id": "35898463",
+       "dorsal": "17",
+       "name": "Zhang, D.",
+       "full": "Zhang, Danni",
+       "noshow": false
+      },
+      {
+       "id": "16161122",
+       "dorsal": "18",
+       "name": "Cano Manjón, R.",
+       "full": "Cano Manjón, Raul",
+       "noshow": false
+      },
+      {
+       "id": "16115634",
+       "dorsal": "51",
+       "name": "Sanz Santiago, J.",
+       "full": "Sanz Santiago, Jose Carlos",
+       "noshow": false
+      }
+     ]
+    },
+    "v": {
+     "tit": [
+      {
+       "id": "15635727",
+       "dorsal": "1",
+       "name": "Cortes Muñoz, A.",
+       "full": "Cortes Muñoz, Antonio",
+       "noshow": false
+      },
+      {
+       "id": "26285272",
+       "dorsal": "4",
+       "name": "Carnero Maese, P.",
+       "full": "Carnero Maese, Pablo",
+       "noshow": false
+      },
+      {
+       "id": "18714937",
+       "dorsal": "5",
+       "name": "Castillo Doctor, A.",
+       "full": "Castillo Doctor, Adrian",
+       "noshow": false
+      },
+      {
+       "id": "2255367",
+       "dorsal": "6",
+       "name": "Ruiz Ruiz, A.",
+       "full": "Ruiz Ruiz, Andres",
+       "noshow": false
+      },
+      {
+       "id": "39592",
+       "dorsal": "7",
+       "name": "Palomo Ruiz, J.",
+       "full": "Palomo Ruiz, Jose Juan",
+       "noshow": false
+      },
+      {
+       "id": "2254370",
+       "dorsal": "8",
+       "name": "Castillo Martin, M.",
+       "full": "Castillo Martin, Miguel",
+       "noshow": false
+      },
+      {
+       "id": "2444776",
+       "dorsal": "10",
+       "name": "Elias Gomez, S.",
+       "full": "Elias Gomez, Sergio",
+       "noshow": false
+      },
+      {
+       "id": "26234951",
+       "dorsal": "11",
+       "name": "Alonso Vidal, D.",
+       "full": "Alonso Vidal, Diego",
+       "noshow": false
+      },
+      {
+       "id": "18984857",
+       "dorsal": "14",
+       "name": "Pasion Lopez, J.",
+       "full": "Pasion Lopez, Javier",
+       "noshow": false
+      },
+      {
+       "id": "2254567",
+       "dorsal": "21",
+       "name": "Luque Sanz, A.",
+       "full": "Luque Sanz, Alejandro",
+       "noshow": false
+      },
+      {
+       "id": "39500",
+       "dorsal": "22",
+       "name": "Castellanos Pinazo, J.",
+       "full": "Castellanos Pinazo, Javier",
+       "noshow": false
+      }
+     ],
+     "sup": [
+      {
+       "id": "7948869",
+       "dorsal": "3",
+       "name": "Aguilar Fernandez, J.",
+       "full": "Aguilar Fernandez, Juan Luis",
+       "noshow": false
+      },
+      {
+       "id": "4555379",
+       "dorsal": "19",
+       "name": "Sanchez Fernandez, I.",
+       "full": "Sanchez Fernandez, Izan",
+       "noshow": false
+      },
+      {
+       "id": "4555491",
+       "dorsal": "20",
+       "name": "Millan Pinto, D.",
+       "full": "Millan Pinto, Diego Jesus",
+       "noshow": false
+      },
+      {
+       "id": "5172544",
+       "dorsal": "30",
+       "name": "Alda Gomez, V.",
+       "full": "Alda Gomez, Victor",
        "noshow": false
       }
      ]
